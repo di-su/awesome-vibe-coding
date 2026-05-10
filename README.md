@@ -26,6 +26,7 @@ Whether you're pairing with Claude, cursor-hopping through code, or building wit
 - [Sourcegraph Cody](https://sourcegraph.com/cody) - AI coding assistant that knows your entire codebase.
 - [Continue](https://continue.dev/) - Open-source autopilot for VS Code and JetBrains.
 - [Aider](https://aider.chat/) - AI pair programming in your terminal.
+- [agenttrace](https://github.com/luoyuctl/agenttrace) - Local TUI and reports for inspecting AI coding-agent sessions, costs, tool calls, and run history.
 
 ### Specialized Tools
 - [v0.dev](https://v0.dev/) - Generate UI components with AI from Vercel.
