@@ -64,6 +64,7 @@ Whether you're pairing with Claude, cursor-hopping through code, or building wit
 
 ### AI-Assisted Development
 - [AI-Assisted Development Course](https://www.deeplearning.ai/short-courses/pair-programming-llm/) - DeepLearning.AI course on pair programming with LLMs.
+- [BuildMuse](https://buildmuse.design/) - Curated visual references for giving AI coding agents clearer interface, motion, and product direction.
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) - Comprehensive guide to prompt engineering.
 - [LangChain Documentation](https://python.langchain.com/) - Building applications with LLMs.
 - [Simon Willison's Blog](https://simonwillison.net/) - Excellent posts on AI-assisted development.
