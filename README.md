@@ -128,6 +128,7 @@ Whether you're pairing with Claude, cursor-hopping through code, or building wit
 - [LiteLLM](https://github.com/BerriAI/litellm) - Call 100+ LLMs using the same I/O format.
 
 ### Developer Productivity
+- [NextReset](https://nextreset.ai/) - Tracks Codex reset-history observations and official AI-service incidents with a browser-local personal countdown.
 - [Raycast](https://github.com/raycast/extensions) - Extendable launcher extensions.
 - [Fig](https://github.com/withfig/autocomplete) - Terminal autocomplete.
 - [Warp](https://github.com/warpdotdev/Warp) - Modern terminal built with Rust.
