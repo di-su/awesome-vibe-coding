@@ -33,6 +33,7 @@ Whether you're pairing with Claude, cursor-hopping through code, or building wit
 - [GPT-Engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify what you want to build and the AI builds it.
 - [Smol Developer](https://github.com/smol-ai/developer) - Your own junior developer AI agent.
 - [Mentat](https://www.mentat.ai/) - AI coding assistant that understands your entire codebase.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into reviewable pull requests.
 
 ### Code Review & Analysis
 - [CodeRabbit](https://coderabbit.ai/) - AI-powered code reviews.
