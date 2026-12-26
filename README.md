@@ -98,6 +98,7 @@ Whether you're pairing with Claude, cursor-hopping through code, or building wit
 - [Discord.py](https://discord.gg/dpy) - Python Discord API community.
 - [Reactiflux](https://www.reactiflux.com/) - React developers on Discord.
 - [TechMasters](https://techmasters.chat/) - Tech professionals Slack community.
+- [Workium](https://discord.gg/Kt97DrQbe4) - Discord for builders to share unfinished projects and discuss how to test AI features.
 
 ## Podcasts & Content
 
